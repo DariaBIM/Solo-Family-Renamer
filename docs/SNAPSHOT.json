@@ -1,0 +1,842 @@
+{
+  "version": "1.0.0",
+  "source_commit": "52236b802de16b21e62d32cf84b21ec0806ebc52",
+  "copied_on": "2026-11-30",
+  "changes": "Portfolio documentation and media added; plugin README replaced. All C#, XAML, project files and embedded documents copied without changes.",
+  "files": [
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Models/CsvExportOptions.cs",
+      "source_blob_sha": "f2f1c22ad7a1fa96f5cbf200acadd0b2332fac32",
+      "copied_blob_sha": "f2f1c22ad7a1fa96f5cbf200acadd0b2332fac32",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Models/ExcelExportOptions.cs",
+      "source_blob_sha": "ebc9efc7705bd87d1655ee5f7957483600f9c92d",
+      "copied_blob_sha": "ebc9efc7705bd87d1655ee5f7957483600f9c92d",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Models/ExportColumn.cs",
+      "source_blob_sha": "80525989f6ae59f0967d86101ea76c1d9a720bb4",
+      "copied_blob_sha": "80525989f6ae59f0967d86101ea76c1d9a720bb4",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Models/ExportRow.cs",
+      "source_blob_sha": "89fadac9da011bdbc6b7ed37fc76613ee6e2d981",
+      "copied_blob_sha": "89fadac9da011bdbc6b7ed37fc76613ee6e2d981",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Models/ExportTable.cs",
+      "source_blob_sha": "69482ffb02d46b13b03a28b6f3edb72aecb2905f",
+      "copied_blob_sha": "69482ffb02d46b13b03a28b6f3edb72aecb2905f",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Models/PdfExportOptions.cs",
+      "source_blob_sha": "caefde297744542183504efc90845f71d9cecd9c",
+      "copied_blob_sha": "caefde297744542183504efc90845f71d9cecd9c",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Options/CsvExportPresets.cs",
+      "source_blob_sha": "2b58b8618003b1726b9fc799071958bebd95919f",
+      "copied_blob_sha": "2b58b8618003b1726b9fc799071958bebd95919f",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Options/GoogleSheetsExportOptions.cs",
+      "source_blob_sha": "ac7bde55b82ef03285eb8ea332779cc1a5eaa9de",
+      "copied_blob_sha": "ac7bde55b82ef03285eb8ea332779cc1a5eaa9de",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/ParametersExportInfo.cs",
+      "source_blob_sha": "228683b27e4a2e3392602a9ded3518a03dceefac",
+      "copied_blob_sha": "228683b27e4a2e3392602a9ded3518a03dceefac",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Properties/AssemblyInfo.cs",
+      "source_blob_sha": "5f0a7d57102cf5043325cca13a2176a3992f011c",
+      "copied_blob_sha": "5f0a7d57102cf5043325cca13a2176a3992f011c",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Services/CsvExportService.cs",
+      "source_blob_sha": "ce1f22f6b45e73a42b0491f2a14eb0d1e73400fd",
+      "copied_blob_sha": "ce1f22f6b45e73a42b0491f2a14eb0d1e73400fd",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Services/ExcelExportService.cs",
+      "source_blob_sha": "8732df7e12dc5eb01010b405ca5b9d1d80e785c0",
+      "copied_blob_sha": "8732df7e12dc5eb01010b405ca5b9d1d80e785c0",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Services/GoogleSheetsExportService.cs",
+      "source_blob_sha": "079457d970f9b47dc57b6783f28eac8c783fbd13",
+      "copied_blob_sha": "079457d970f9b47dc57b6783f28eac8c783fbd13",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Services/HtmlExportService.cs",
+      "source_blob_sha": "d58a4ae7a73c79591db882d951ace7afa600cf16",
+      "copied_blob_sha": "d58a4ae7a73c79591db882d951ace7afa600cf16",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Services/PdfExportService.cs",
+      "source_blob_sha": "45d89c792a146627c2b9d47706f3aa9ed64b4147",
+      "copied_blob_sha": "45d89c792a146627c2b9d47706f3aa9ed64b4147",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/Utils/ExportTextHelper.cs",
+      "source_blob_sha": "5d8e0b72f020db0c30e6901444099b2aa791e9d3",
+      "copied_blob_sha": "5d8e0b72f020db0c30e6901444099b2aa791e9d3",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/ZimovetsPluginLibrary.Parameters.Export.csproj",
+      "source_blob_sha": "9616af57a49eb048776219e92b604630173bd29a",
+      "copied_blob_sha": "9616af57a49eb048776219e92b604630173bd29a",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/net10/ZimovetsPluginLibrary.Parameters.Export.net10.csproj",
+      "source_blob_sha": "d04eb00dbe33330f2de6c89381b57c997faddaaf",
+      "copied_blob_sha": "d04eb00dbe33330f2de6c89381b57c997faddaaf",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/net8/ZimovetsPluginLibrary.Parameters.Export.net8.csproj",
+      "source_blob_sha": "1f0d63dc4a80b7659a34a14c0937bb9704994167",
+      "copied_blob_sha": "1f0d63dc4a80b7659a34a14c0937bb9704994167",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Export/packages.config",
+      "source_blob_sha": "f530ca201a05603635a327147dde3393e22525b4",
+      "copied_blob_sha": "f530ca201a05603635a327147dde3393e22525b4",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Models/ImportColumn.cs",
+      "source_blob_sha": "b94593e0a5a4285e6f0a12d25cb51a71c092d333",
+      "copied_blob_sha": "b94593e0a5a4285e6f0a12d25cb51a71c092d333",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Models/ImportRow.cs",
+      "source_blob_sha": "af9408bbecc641fd03b66fdb9b9855e5cc501602",
+      "copied_blob_sha": "af9408bbecc641fd03b66fdb9b9855e5cc501602",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Models/ImportTable.cs",
+      "source_blob_sha": "9ad0c88a46a4d25497b5d38f4e810e8b7306898a",
+      "copied_blob_sha": "9ad0c88a46a4d25497b5d38f4e810e8b7306898a",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Options/CsvImportOptions.cs",
+      "source_blob_sha": "7be799761af4efce39d731700a3a01a2f66a5a6b",
+      "copied_blob_sha": "7be799761af4efce39d731700a3a01a2f66a5a6b",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Options/ExcelImportOptions.cs",
+      "source_blob_sha": "513a72774d972be88dfe98dab1a85e9f28370328",
+      "copied_blob_sha": "513a72774d972be88dfe98dab1a85e9f28370328",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Properties/AssemblyInfo.cs",
+      "source_blob_sha": "a5f54f44926b0825b771c365308381a651b085dc",
+      "copied_blob_sha": "a5f54f44926b0825b771c365308381a651b085dc",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Services/CsvImportService.cs",
+      "source_blob_sha": "ce94998fefbb90503f48fff7d634c92d00efed1c",
+      "copied_blob_sha": "ce94998fefbb90503f48fff7d634c92d00efed1c",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Services/ExcelImportService.cs",
+      "source_blob_sha": "1c4d4fc861c1cb022412ef862c200f4ee03a0f4e",
+      "copied_blob_sha": "1c4d4fc861c1cb022412ef862c200f4ee03a0f4e",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Utils/.gitkeep",
+      "source_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "copied_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/Utils/CsvImportHelper.cs",
+      "source_blob_sha": "423c739df9a786bdaff203320344de913dc0dfc1",
+      "copied_blob_sha": "423c739df9a786bdaff203320344de913dc0dfc1",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/ZimovetsPluginLibrary.Parameters.Import.csproj",
+      "source_blob_sha": "bff388230ceffdb75476ee4afcaee2d0e1a9d15f",
+      "copied_blob_sha": "bff388230ceffdb75476ee4afcaee2d0e1a9d15f",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/ZimovetsPluginLibrary.Parameters.Import.sln",
+      "source_blob_sha": "0e0f1283f28fa6934f3b1257308150d615d3b5cd",
+      "copied_blob_sha": "0e0f1283f28fa6934f3b1257308150d615d3b5cd",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/net10/ZimovetsPluginLibrary.Parameters.Import.net10.csproj",
+      "source_blob_sha": "97cc2563ea6d7bd96682b081af16aa6bddb8d820",
+      "copied_blob_sha": "97cc2563ea6d7bd96682b081af16aa6bddb8d820",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/net8/ZimovetsPluginLibrary.Parameters.Import.net8.csproj",
+      "source_blob_sha": "afac6b90c5ad7f770f54b5e42ab62cd49cbfd98f",
+      "copied_blob_sha": "afac6b90c5ad7f770f54b5e42ab62cd49cbfd98f",
+      "unchanged": true
+    },
+    {
+      "path": "Library/ZimovetsPluginLibrary.Parameters.Import/packages.config",
+      "source_blob_sha": "2799c5634557093e6d5788296472065c6e67f5bf",
+      "copied_blob_sha": "2799c5634557093e6d5788296472065c6e67f5bf",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/README.md",
+      "source_blob_sha": "cc5f654abe8031a3c2c4c4c36038ad400ed2102a",
+      "copied_blob_sha": "dbbbbc64abc27c68a6bfefa9ad69438c1ac183d5",
+      "unchanged": false
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV01.R23/RevitAPI_FamilyRenamerV01.R23.csproj",
+      "source_blob_sha": "77c5893dcd3b2b4baf9400fba212931b13571878",
+      "copied_blob_sha": "77c5893dcd3b2b4baf9400fba212931b13571878",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV01.R24/RevitAPI_FamilyRenamerV01.R24.csproj",
+      "source_blob_sha": "81134de2d8b1b9fd14eb3cff732e4c5c54784463",
+      "copied_blob_sha": "81134de2d8b1b9fd14eb3cff732e4c5c54784463",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV01.R25/RevitAPI_FamilyRenamerV01.R25.csproj",
+      "source_blob_sha": "646648de325c85c8ad5f1c404c4bb32436d05471",
+      "copied_blob_sha": "646648de325c85c8ad5f1c404c4bb32436d05471",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV01.R26/RevitAPI_FamilyRenamerV01.R26.csproj",
+      "source_blob_sha": "ba488feab21d3322215496a9d658225736396422",
+      "copied_blob_sha": "ba488feab21d3322215496a9d658225736396422",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV01.R27/RevitAPI_FamilyRenamerV01.R27.csproj",
+      "source_blob_sha": "00ecfdf4b2a3f2be3763df9cc9e5044a238f3306",
+      "copied_blob_sha": "00ecfdf4b2a3f2be3763df9cc9e5044a238f3306",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV01.sln",
+      "source_blob_sha": "f12c0b93a1955e5e500943ca4218c8a2dbf3419c",
+      "copied_blob_sha": "f12c0b93a1955e5e500943ca4218c8a2dbf3419c",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Main.cs",
+      "source_blob_sha": "8c4e499bc9f67d96e2cb51d9adb3946a8a2f6496",
+      "copied_blob_sha": "8c4e499bc9f67d96e2cb51d9adb3946a8a2f6496",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/MainView/MainView.xaml",
+      "source_blob_sha": "227fb3cfb232b024352be8963a999c41642f5833",
+      "copied_blob_sha": "227fb3cfb232b024352be8963a999c41642f5833",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/MainView/MainView.xaml.cs",
+      "source_blob_sha": "b357f9ad2867cd31a3b3f17d886b970bf8baf0b4",
+      "copied_blob_sha": "b357f9ad2867cd31a3b3f17d886b970bf8baf0b4",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/.gitkeep",
+      "source_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "copied_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/CsvFamilyRenameItem.cs",
+      "source_blob_sha": "c7402ced0fb8398b182025bb3ccbdea6a5b67dcc",
+      "copied_blob_sha": "c7402ced0fb8398b182025bb3ccbdea6a5b67dcc",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/ExportFormat.cs",
+      "source_blob_sha": "c2ca73d821fb682e06c73df4f16c06928aedc81e",
+      "copied_blob_sha": "c2ca73d821fb682e06c73df4f16c06928aedc81e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/FamilyRenameRow.cs",
+      "source_blob_sha": "7c7f3e2561932f9e3ef36b3292e75c4463ad59fb",
+      "copied_blob_sha": "7c7f3e2561932f9e3ef36b3292e75c4463ad59fb",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/ImportFormat.cs",
+      "source_blob_sha": "ce1808523dc605a31c45c7c954319ea1c228fb8e",
+      "copied_blob_sha": "ce1808523dc605a31c45c7c954319ea1c228fb8e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/MappingCsvItem.cs",
+      "source_blob_sha": "ad000dc0f5dad6c1f519a287d1e0c3006438aa71",
+      "copied_blob_sha": "ad000dc0f5dad6c1f519a287d1e0c3006438aa71",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/MappingRenameHistoryItem.cs",
+      "source_blob_sha": "db2fa52d504166a1dd3fcfd005c901f4caac02e3",
+      "copied_blob_sha": "db2fa52d504166a1dd3fcfd005c901f4caac02e3",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/MappingRenameResult.cs",
+      "source_blob_sha": "f5f6d7a7d960ced1962de56d841a47cf6834c8b0",
+      "copied_blob_sha": "f5f6d7a7d960ced1962de56d841a47cf6834c8b0",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/MappingRenameRow.cs",
+      "source_blob_sha": "21d2476529e2219f4ca19e09f4bfddefd5edb08e",
+      "copied_blob_sha": "21d2476529e2219f4ca19e09f4bfddefd5edb08e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/MappingTargetMode.cs",
+      "source_blob_sha": "225b63d2dbcc4f02c35f2534988b2820b178be31",
+      "copied_blob_sha": "225b63d2dbcc4f02c35f2534988b2820b178be31",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/RenameHistoryItem.cs",
+      "source_blob_sha": "0ba08f53c0ec073ff634325fd96f68f97d8733a5",
+      "copied_blob_sha": "0ba08f53c0ec073ff634325fd96f68f97d8733a5",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/ScheduleInfo.cs",
+      "source_blob_sha": "eea3237bad66405cc12cd7ad6b8e37ae9ef3706e",
+      "copied_blob_sha": "eea3237bad66405cc12cd7ad6b8e37ae9ef3706e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/TextCaseMode.cs",
+      "source_blob_sha": "04a2e00fcab1f621af8a5d5be574e8b05ec37ef1",
+      "copied_blob_sha": "04a2e00fcab1f621af8a5d5be574e8b05ec37ef1",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Models/ToolRowMode.cs",
+      "source_blob_sha": "5da2f253b27cda92987db8378cbded3c903dae1f",
+      "copied_blob_sha": "5da2f253b27cda92987db8378cbded3c903dae1f",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Properties/AssemblyInfo.cs",
+      "source_blob_sha": "27a642b4d70eefb087df76dd1277ae00713b31cc",
+      "copied_blob_sha": "27a642b4d70eefb087df76dd1277ae00713b31cc",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Documentation/PrivacyPolicy.html",
+      "source_blob_sha": "bc06d4f999a5ffecdd7ef8566d58ae5716391c5c",
+      "copied_blob_sha": "bc06d4f999a5ffecdd7ef8566d58ae5716391c5c",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/.gitkeep",
+      "source_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "copied_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Apply.png",
+      "source_blob_sha": "bf49e818797268987262133733e5fd3f23d56ab9",
+      "copied_blob_sha": "bf49e818797268987262133733e5fd3f23d56ab9",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Apply_V2.png",
+      "source_blob_sha": "bbd2364258e573afd7d2b13209e6def54b1218ef",
+      "copied_blob_sha": "bbd2364258e573afd7d2b13209e6def54b1218ef",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Apply_V2_OnPrimary.png",
+      "source_blob_sha": "f38b72d9b2d42ffc779725372899461f6c45b91a",
+      "copied_blob_sha": "f38b72d9b2d42ffc779725372899461f6c45b91a",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Both.png",
+      "source_blob_sha": "b84f359fd2723926a4f2e87ba93c665061f6d7f9",
+      "copied_blob_sha": "b84f359fd2723926a4f2e87ba93c665061f6d7f9",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Category.png",
+      "source_blob_sha": "0bccf00d97778fa1b5a8f79d4c9c7bbc51275eea",
+      "copied_blob_sha": "0bccf00d97778fa1b5a8f79d4c9c7bbc51275eea",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Clear.png",
+      "source_blob_sha": "6e3fbc782508899b166210bc15abd710e4ab5491",
+      "copied_blob_sha": "6e3fbc782508899b166210bc15abd710e4ab5491",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Clear_V2.png",
+      "source_blob_sha": "3ca8d70758901b0b13f391733a3c47e496d4f195",
+      "copied_blob_sha": "3ca8d70758901b0b13f391733a3c47e496d4f195",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Export_CSV.png",
+      "source_blob_sha": "fac9ea66662b903e33f4cd2a32c7784bfc85e288",
+      "copied_blob_sha": "fac9ea66662b903e33f4cd2a32c7784bfc85e288",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Export_CSV_V2.png",
+      "source_blob_sha": "e6abe768c82c84302edeeb64f77a8f7db6448559",
+      "copied_blob_sha": "e6abe768c82c84302edeeb64f77a8f7db6448559",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Export_Table.png",
+      "source_blob_sha": "047dce631d8d0e68db65caf002e147c12c0dbaa8",
+      "copied_blob_sha": "047dce631d8d0e68db65caf002e147c12c0dbaa8",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Family.png",
+      "source_blob_sha": "c9ecfd68cef23cffb601e7f12eb70ae1610e3b02",
+      "copied_blob_sha": "c9ecfd68cef23cffb601e7f12eb70ae1610e3b02",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Filter.png",
+      "source_blob_sha": "a3916b2419f0baa29e6c5a03455f0ff14757be28",
+      "copied_blob_sha": "a3916b2419f0baa29e6c5a03455f0ff14757be28",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Find_Replace.png",
+      "source_blob_sha": "e6eca3fc6fb158e60a250458ea1abb65e3cec29b",
+      "copied_blob_sha": "e6eca3fc6fb158e60a250458ea1abb65e3cec29b",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Import_CSV.png",
+      "source_blob_sha": "d428014d3fb668f4404216c4cdef4f80a739e2ca",
+      "copied_blob_sha": "d428014d3fb668f4404216c4cdef4f80a739e2ca",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Import_CSV_V2.png",
+      "source_blob_sha": "80cf801cc8915b5ae4faf0882ad732a92c7b8986",
+      "copied_blob_sha": "80cf801cc8915b5ae4faf0882ad732a92c7b8986",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Invert.png",
+      "source_blob_sha": "0a3a98b44d3aef6c329475a0879a127b50320357",
+      "copied_blob_sha": "0a3a98b44d3aef6c329475a0879a127b50320357",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Invert_V2.png",
+      "source_blob_sha": "e0434f1f93ab9f7d283139786b2c658fce5f2fd7",
+      "copied_blob_sha": "e0434f1f93ab9f7d283139786b2c658fce5f2fd7",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Lowercase.png",
+      "source_blob_sha": "f0802f2be8aefa4a39741fce9583eb2de998c1df",
+      "copied_blob_sha": "f0802f2be8aefa4a39741fce9583eb2de998c1df",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Lowercase_V2.png",
+      "source_blob_sha": "53614ef14d8b6c4333e81d023bba7a57508e3b2e",
+      "copied_blob_sha": "53614ef14d8b6c4333e81d023bba7a57508e3b2e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/OK.png",
+      "source_blob_sha": "a60bb958a4ecd0d69cd7c1f386b39a7f5d38d6c4",
+      "copied_blob_sha": "a60bb958a4ecd0d69cd7c1f386b39a7f5d38d6c4",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Prefix.png",
+      "source_blob_sha": "2ae35245ba3ff512d7da06a25e0873c691934caa",
+      "copied_blob_sha": "2ae35245ba3ff512d7da06a25e0873c691934caa",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Prefix_V2.png",
+      "source_blob_sha": "31fad426112aa5cd69a538cd422a8f5f8d99da85",
+      "copied_blob_sha": "31fad426112aa5cd69a538cd422a8f5f8d99da85",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Refresh_V2.png",
+      "source_blob_sha": "eac8922e733ebe5984ec3604193e16eb6db42371",
+      "copied_blob_sha": "eac8922e733ebe5984ec3604193e16eb6db42371",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Search.png",
+      "source_blob_sha": "3d569b9d38f67c2f055fde113d685e4c4d8b7fd2",
+      "copied_blob_sha": "3d569b9d38f67c2f055fde113d685e4c4d8b7fd2",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Select_All.png",
+      "source_blob_sha": "c815917685dd39d5b0223111d9c9d7fe7957b613",
+      "copied_blob_sha": "c815917685dd39d5b0223111d9c9d7fe7957b613",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Select_All_V2.png",
+      "source_blob_sha": "21852d9692909f23da74f84c1194ef8784c0485c",
+      "copied_blob_sha": "21852d9692909f23da74f84c1194ef8784c0485c",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Solo_Duck_64.png",
+      "source_blob_sha": "42611f4e3979384005324f915adf2786de81dad0",
+      "copied_blob_sha": "42611f4e3979384005324f915adf2786de81dad0",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Source_Schedule.png",
+      "source_blob_sha": "5e94d04fa479c4da4037139a2a9d38b7e8d908bb",
+      "copied_blob_sha": "5e94d04fa479c4da4037139a2a9d38b7e8d908bb",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Suffix.png",
+      "source_blob_sha": "b91357b0b88c44f0ec250dfc90e9e86a65c27e7b",
+      "copied_blob_sha": "b91357b0b88c44f0ec250dfc90e9e86a65c27e7b",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Suffix_V2.png",
+      "source_blob_sha": "cea9823686a59a2d9113647c19534b6a40981251",
+      "copied_blob_sha": "cea9823686a59a2d9113647c19534b6a40981251",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Title_Case.png",
+      "source_blob_sha": "cbcd519ed69ce58613ecf7bd6278d04af7a89304",
+      "copied_blob_sha": "cbcd519ed69ce58613ecf7bd6278d04af7a89304",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Title_Case_V2.png",
+      "source_blob_sha": "86994f3bf9e07350bb93564a927b7777da19f661",
+      "copied_blob_sha": "86994f3bf9e07350bb93564a927b7777da19f661",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Two-tone duck Q logo icon.png",
+      "source_blob_sha": "ad60e9945cab0e92261d3eb6bc277731a9c8671a",
+      "copied_blob_sha": "ad60e9945cab0e92261d3eb6bc277731a9c8671a",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Type.png",
+      "source_blob_sha": "9eaf7d2f59c41b8b6fcc6835971fdbb9cebbc224",
+      "copied_blob_sha": "9eaf7d2f59c41b8b6fcc6835971fdbb9cebbc224",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Undo.png",
+      "source_blob_sha": "27b6597296b0c178ceec551528feaa5372122d1e",
+      "copied_blob_sha": "27b6597296b0c178ceec551528feaa5372122d1e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Undo_V2.png",
+      "source_blob_sha": "deadf1ead319ce6a0d45c0ed8c945e7c5894cb66",
+      "copied_blob_sha": "deadf1ead319ce6a0d45c0ed8c945e7c5894cb66",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Uppercase.png",
+      "source_blob_sha": "52c6ad640ea465f160f6a4427919757651a98ef0",
+      "copied_blob_sha": "52c6ad640ea465f160f6a4427919757651a98ef0",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Uppercase_V2.png",
+      "source_blob_sha": "f7b8e79f77d07b93e7369b9b901a6e3e770e35de",
+      "copied_blob_sha": "f7b8e79f77d07b93e7369b9b901a6e3e770e35de",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Validate.png",
+      "source_blob_sha": "9f12aafe065b1d5ff55d0574310ecec428441071",
+      "copied_blob_sha": "9f12aafe065b1d5ff55d0574310ecec428441071",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Validate_V2.png",
+      "source_blob_sha": "ea1c0ff2f67a4f80e1fa820d57bff272bb44f2e2",
+      "copied_blob_sha": "ea1c0ff2f67a4f80e1fa820d57bff272bb44f2e2",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Icons/Warning.png",
+      "source_blob_sha": "d840e04cc575422f71222b3ced0772cc64d1ff6c",
+      "copied_blob_sha": "d840e04cc575422f71222b3ced0772cc64d1ff6c",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Styles/AppTheme.xaml",
+      "source_blob_sha": "9cbaf93dade5aa5d4ee6abf2625bb3c0df5ae251",
+      "copied_blob_sha": "9cbaf93dade5aa5d4ee6abf2625bb3c0df5ae251",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/RevitAPI_FamilyRenamerV02.R22.csproj",
+      "source_blob_sha": "06a8d49cc3545ae6fd8e3f7c3f0183dbabffba3a",
+      "copied_blob_sha": "06a8d49cc3545ae6fd8e3f7c3f0183dbabffba3a",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/RevitAPI_FamilyRenamerV02.R22.sln",
+      "source_blob_sha": "8c0a58c0845b1b75ac31325e32ca63432a6c83ae",
+      "copied_blob_sha": "8c0a58c0845b1b75ac31325e32ca63432a6c83ae",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/.gitkeep",
+      "source_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "copied_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/CsvImportService.cs",
+      "source_blob_sha": "766194f27619a09d7075d0bbb94760f3d8bf2562",
+      "copied_blob_sha": "766194f27619a09d7075d0bbb94760f3d8bf2562",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/EmbeddedDocumentService.cs",
+      "source_blob_sha": "f1279eaf9d490742950991d48e62ec40111a5e8e",
+      "copied_blob_sha": "f1279eaf9d490742950991d48e62ec40111a5e8e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/ExportOrchestrator.cs",
+      "source_blob_sha": "d7e466f877558e0a09b82ea84bd4b92a07c599dd",
+      "copied_blob_sha": "d7e466f877558e0a09b82ea84bd4b92a07c599dd",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/FamilyCollectorService.cs",
+      "source_blob_sha": "ed8348095b8c6508bd1299ea3723d3e4ccb09157",
+      "copied_blob_sha": "ed8348095b8c6508bd1299ea3723d3e4ccb09157",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/FamilyCountService.cs",
+      "source_blob_sha": "7acd790caca98167f11dcd4e4162059e6172a2d9",
+      "copied_blob_sha": "7acd790caca98167f11dcd4e4162059e6172a2d9",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/FamilyCsvTemplateExportTableBuilder.cs",
+      "source_blob_sha": "7fa4df16105b5ded6e614097952e8b0cba4e9d90",
+      "copied_blob_sha": "7fa4df16105b5ded6e614097952e8b0cba4e9d90",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/FamilyExcelExportTableBuilder.cs",
+      "source_blob_sha": "ebd60dd15d0f5fd2430b2f519213c23231d4b562",
+      "copied_blob_sha": "ebd60dd15d0f5fd2430b2f519213c23231d4b562",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/FamilyImportProposalService.cs",
+      "source_blob_sha": "0cf021ba67a84382a907b850a088c1f598314919",
+      "copied_blob_sha": "0cf021ba67a84382a907b850a088c1f598314919",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/FamilyRenameService.cs",
+      "source_blob_sha": "9da3cba85b77c96875512f70c2d22fbc6e1f772d",
+      "copied_blob_sha": "9da3cba85b77c96875512f70c2d22fbc6e1f772d",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/FamilyRenameValidationService.cs",
+      "source_blob_sha": "072f4b399f6899eb0c14e9d2672a7337d1014cee",
+      "copied_blob_sha": "072f4b399f6899eb0c14e9d2672a7337d1014cee",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/ImportTableMapper.cs",
+      "source_blob_sha": "0ca6d4a44e0e117cae460bf63f718313a80701fc",
+      "copied_blob_sha": "0ca6d4a44e0e117cae460bf63f718313a80701fc",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingCsvImportService.cs",
+      "source_blob_sha": "0feca4d6e477c0a04b8f686bbe16d4b2dc503732",
+      "copied_blob_sha": "0feca4d6e477c0a04b8f686bbe16d4b2dc503732",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingCsvTemplateExportTableBuilder.cs",
+      "source_blob_sha": "321f2ff06169a9c626f8a63040333ec9e2c372f8",
+      "copied_blob_sha": "321f2ff06169a9c626f8a63040333ec9e2c372f8",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingExcelExportTableBuilder.cs",
+      "source_blob_sha": "cee969826c69ea1b91117bc0627bd2dd6b2be6ac",
+      "copied_blob_sha": "cee969826c69ea1b91117bc0627bd2dd6b2be6ac",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingImportProposalService.cs",
+      "source_blob_sha": "9e0b83b3580a0e4f991e815be3f25b53f4a6b583",
+      "copied_blob_sha": "9e0b83b3580a0e4f991e815be3f25b53f4a6b583",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingRenameService.cs",
+      "source_blob_sha": "9ed6773401c14ca9b0969166711f574b151f0664",
+      "copied_blob_sha": "9ed6773401c14ca9b0969166711f574b151f0664",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingRenameValidationService.cs",
+      "source_blob_sha": "8716d41967ce5fa5ca6e1e7725e2fdf81ffd1e57",
+      "copied_blob_sha": "8716d41967ce5fa5ca6e1e7725e2fdf81ffd1e57",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingTableCollectorService.cs",
+      "source_blob_sha": "64b4cad5efc102ee8f44d8b520a69237931206f5",
+      "copied_blob_sha": "64b4cad5efc102ee8f44d8b520a69237931206f5",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/MappingUndoRenameService.cs",
+      "source_blob_sha": "6e05c15f48cac866e8085636512a10b36e0eaa2a",
+      "copied_blob_sha": "6e05c15f48cac866e8085636512a10b36e0eaa2a",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/ScheduleCollectorService.cs",
+      "source_blob_sha": "9f09344448823d529a7fa8cb42aa4a9553332451",
+      "copied_blob_sha": "9f09344448823d529a7fa8cb42aa4a9553332451",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/ScheduleTypeFilterService.cs",
+      "source_blob_sha": "09212420813cc2f523d6f877f867e7d0f4ac6ee5",
+      "copied_blob_sha": "09212420813cc2f523d6f877f867e7d0f4ac6ee5",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Services/UndoRenameService.cs",
+      "source_blob_sha": "5c22ab9f07c924c9a83ddebcd407506d6a5008df",
+      "copied_blob_sha": "5c22ab9f07c924c9a83ddebcd407506d6a5008df",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Utils/RelayCommand.cs",
+      "source_blob_sha": "b71fcaabadfd232276179af3386f7baafdf8ea8f",
+      "copied_blob_sha": "b71fcaabadfd232276179af3386f7baafdf8ea8f",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Utils/TextCaseConversionService.cs",
+      "source_blob_sha": "6afdde4b7cafcefa837bdef0742c11a414cb82dc",
+      "copied_blob_sha": "6afdde4b7cafcefa837bdef0742c11a414cb82dc",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/ViewModels/MainViewViewModel.cs",
+      "source_blob_sha": "eed1f46be674285fa69f7c120661eb36133ed2bb",
+      "copied_blob_sha": "eed1f46be674285fa69f7c120661eb36133ed2bb",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Views/AboutWindow.xaml",
+      "source_blob_sha": "5c7790d5d09d6197c6fb9439328f0f5fce60af3e",
+      "copied_blob_sha": "5c7790d5d09d6197c6fb9439328f0f5fce60af3e",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Views/AboutWindow.xaml.cs",
+      "source_blob_sha": "64640f041a282b6906e3c2caa490de2bd749dc76",
+      "copied_blob_sha": "64640f041a282b6906e3c2caa490de2bd749dc76",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/Write-SoloFamilyRenamerAddin.ps1",
+      "source_blob_sha": "0492b96778f7c09d6fdd2e7c95111462e04cdaae",
+      "copied_blob_sha": "0492b96778f7c09d6fdd2e7c95111462e04cdaae",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/XlsxRoundTrip.Tests/Program.cs",
+      "source_blob_sha": "55aae79a21f37fbf64b2615fcbf59eb30b9b15d7",
+      "copied_blob_sha": "55aae79a21f37fbf64b2615fcbf59eb30b9b15d7",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/XlsxRoundTrip.Tests/XlsxRoundTrip.Tests.csproj",
+      "source_blob_sha": "69ec66e4e402fb22f67bbb7208e56b80d051f458",
+      "copied_blob_sha": "69ec66e4e402fb22f67bbb7208e56b80d051f458",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/global.json",
+      "source_blob_sha": "512142d2bea1add9d1cf54884a7fde22666bad51",
+      "copied_blob_sha": "512142d2bea1add9d1cf54884a7fde22666bad51",
+      "unchanged": true
+    },
+    {
+      "path": "Plugins/RevitAPI_FamilyRenamerV01/RevitAPI_FamilyRenamerV02.R22/Resources/Documentation/Solo-Family-Renamer-User-Guide.pdf",
+      "source_blob_sha": "1fd717c8807f386890e4b8f7ccae628c3bbb918c",
+      "copied_blob_sha": "1fd717c8807f386890e4b8f7ccae628c3bbb918c",
+      "unchanged": true
+    }
+  ]
+}

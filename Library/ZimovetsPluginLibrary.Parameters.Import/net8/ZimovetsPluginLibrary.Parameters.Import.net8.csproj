@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendPlatformToOutputPath>false</AppendPlatformToOutputPath>
+    <Platforms>AnyCPU;x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <RootNamespace>ZimovetsPluginLibrary.Parameters.Import</RootNamespace>
+    <AssemblyName>ZimovetsPluginLibrary.Parameters.Import</AssemblyName>
+    <BaseOutputPath>bin\</BaseOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ClosedXML"><HintPath>..\..\ZimovetsPluginLibrary.Parameters.Export\packages\ClosedXML.0.95.4\lib\netstandard2.0\ClosedXML.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="DocumentFormat.OpenXml"><HintPath>..\..\ZimovetsPluginLibrary.Parameters.Export\packages\DocumentFormat.OpenXml.2.7.2\lib\net46\DocumentFormat.OpenXml.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="ExcelNumberFormat"><HintPath>..\..\ZimovetsPluginLibrary.Parameters.Export\packages\ExcelNumberFormat.1.0.10\lib\netstandard2.0\ExcelNumberFormat.dll</HintPath><Private>true</Private></Reference>
+    <Reference Include="System.IO.Packaging"><HintPath>..\..\ZimovetsPluginLibrary.Parameters.Export\packages\System.IO.Packaging.4.0.0\lib\net46\System.IO.Packaging.dll</HintPath><Private>true</Private></Reference>
+
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\Models\ImportColumn.cs" />
+    <Compile Include="..\Models\ImportRow.cs" />
+    <Compile Include="..\Models\ImportTable.cs" />
+    <Compile Include="..\Options\CsvImportOptions.cs" />
+    <Compile Include="..\Options\ExcelImportOptions.cs" />
+    <Compile Include="..\Services\CsvImportService.cs" />
+    <Compile Include="..\Services\ExcelImportService.cs" />
+    <Compile Include="..\Utils\CsvImportHelper.cs" />
+    <Compile Include="..\Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,171 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+    <EnableDefaultResourceItems>false</EnableDefaultResourceItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <AppendPlatformToOutputPath>false</AppendPlatformToOutputPath>
+    <Platforms>AnyCPU;x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Deterministic>true</Deterministic>
+    <RootNamespace>RevitAPI_FamilyRenamerV02.R22</RootNamespace>
+    <AssemblyName>Solo.FamilyRenamer</AssemblyName>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <PostBuildEvent>setlocal EnableExtensions&#xD;&#xA;if not exist "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026" mkdir "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026"&#xD;&#xA;if not exist "$(APPDATA)\Autodesk\Revit\Addins\2026" mkdir "$(APPDATA)\Autodesk\Revit\Addins\2026"&#xD;&#xA;echo Deploying Solo.FamilyRenamer to "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026" and "$(APPDATA)\Autodesk\Revit\Addins\2026"&#xD;&#xA;copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\Solo.FamilyRenamer.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\Solo.FamilyRenamer.dll" || (echo ERROR: Failed to copy Solo.FamilyRenamer.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\ZimovetsPluginLibrary.Parameters.Export.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\ZimovetsPluginLibrary.Parameters.Export.dll" || (echo ERROR: Failed to copy ZimovetsPluginLibrary.Parameters.Export.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\ZimovetsPluginLibrary.Parameters.Import.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\ZimovetsPluginLibrary.Parameters.Import.dll" || (echo ERROR: Failed to copy ZimovetsPluginLibrary.Parameters.Import.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\ClosedXML.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\ClosedXML.dll" || (echo ERROR: Failed to copy ClosedXML.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\DocumentFormat.OpenXml.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\DocumentFormat.OpenXml.dll" || (echo ERROR: Failed to copy DocumentFormat.OpenXml.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\ExcelNumberFormat.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\ExcelNumberFormat.dll" || (echo ERROR: Failed to copy ExcelNumberFormat.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\PdfSharp.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\PdfSharp.dll" || (echo ERROR: Failed to copy PdfSharp.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;if exist "$(MSBuildProjectDirectory)\bin\$(Configuration)\System.IO.Packaging.dll" copy /Y "$(MSBuildProjectDirectory)\bin\$(Configuration)\System.IO.Packaging.dll" "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\System.IO.Packaging.dll" || (echo ERROR: Failed to copy System.IO.Packaging.dll. Close Revit if it is locking the DLL, then rebuild. &amp; exit /b 1)&#xD;&#xA;powershell -NoProfile -ExecutionPolicy Bypass -File "$(MSBuildProjectDirectory)\..\Write-SoloFamilyRenamerAddin.ps1" -Year 2026 -DllFullPath "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\Solo.FamilyRenamer.dll" -AddinFullPath "$(APPDATA)\Autodesk\Revit\Addins\2026\Solo.FamilyRenamer.addin" || (echo ERROR: Failed to write Solo.FamilyRenamer.addin. &amp; exit /b 1)&#xD;&#xA;if exist "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\RevitAPI_FamilyRenamerV02.R22.dll" del /F /Q "$(LOCALAPPDATA)\Solo\Plugins\FamilyRenamer\2026\RevitAPI_FamilyRenamerV02.R22.dll"&#xD;&#xA;if exist "$(APPDATA)\Autodesk\Revit\Addins\2026\RevitAPI_FamilyRenamerV02.R22.addin" del /F /Q "$(APPDATA)\Autodesk\Revit\Addins\2026\RevitAPI_FamilyRenamerV02.R22.addin"&#xD;&#xA;echo Post-build deploy finished for Revit 2026.</PostBuildEvent>
+    <SupportedOSPlatformVersion>7.0</SupportedOSPlatformVersion>
+    <BaseOutputPath>bin\</BaseOutputPath>
+    <DefineConstants>$(DefineConstants);REVIT2024_OR_GREATER</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="RevitAPI"><HintPath>C:\Program Files\Autodesk\Revit 2026\RevitAPI.dll</HintPath><Private>False</Private></Reference>
+    <Reference Include="RevitAPIUI"><HintPath>C:\Program Files\Autodesk\Revit 2026\RevitAPIUI.dll</HintPath><Private>False</Private></Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Main.cs"><Link>Main.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\ViewModels\MainViewViewModel.cs"><Link>ViewModels\MainViewViewModel.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\ScheduleInfo.cs"><Link>Models\ScheduleInfo.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\FamilyRenameRow.cs"><Link>Models\FamilyRenameRow.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\MappingRenameRow.cs"><Link>Models\MappingRenameRow.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\MappingTargetMode.cs"><Link>Models\MappingTargetMode.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\ExportFormat.cs"><Link>Models\ExportFormat.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\ImportFormat.cs"><Link>Models\ImportFormat.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\ToolRowMode.cs"><Link>Models\ToolRowMode.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\TextCaseMode.cs"><Link>Models\TextCaseMode.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\MappingCsvItem.cs"><Link>Models\MappingCsvItem.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\MappingRenameResult.cs"><Link>Models\MappingRenameResult.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\MappingRenameHistoryItem.cs"><Link>Models\MappingRenameHistoryItem.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\CsvFamilyRenameItem.cs"><Link>Models\CsvFamilyRenameItem.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Models\RenameHistoryItem.cs"><Link>Models\RenameHistoryItem.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\ScheduleCollectorService.cs"><Link>Services\ScheduleCollectorService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\ScheduleTypeFilterService.cs"><Link>Services\ScheduleTypeFilterService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\FamilyCollectorService.cs"><Link>Services\FamilyCollectorService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingTableCollectorService.cs"><Link>Services\MappingTableCollectorService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\FamilyCountService.cs"><Link>Services\FamilyCountService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\FamilyRenameValidationService.cs"><Link>Services\FamilyRenameValidationService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\FamilyRenameService.cs"><Link>Services\FamilyRenameService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\ExportOrchestrator.cs"><Link>Services\ExportOrchestrator.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\FamilyCsvTemplateExportTableBuilder.cs"><Link>Services\FamilyCsvTemplateExportTableBuilder.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\FamilyExcelExportTableBuilder.cs"><Link>Services\FamilyExcelExportTableBuilder.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingCsvTemplateExportTableBuilder.cs"><Link>Services\MappingCsvTemplateExportTableBuilder.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingExcelExportTableBuilder.cs"><Link>Services\MappingExcelExportTableBuilder.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingCsvImportService.cs"><Link>Services\MappingCsvImportService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingRenameValidationService.cs"><Link>Services\MappingRenameValidationService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingRenameService.cs"><Link>Services\MappingRenameService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingUndoRenameService.cs"><Link>Services\MappingUndoRenameService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\ImportTableMapper.cs"><Link>Services\ImportTableMapper.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\MappingImportProposalService.cs"><Link>Services\MappingImportProposalService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\FamilyImportProposalService.cs"><Link>Services\FamilyImportProposalService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\EmbeddedDocumentService.cs"><Link>Services\EmbeddedDocumentService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\CsvImportService.cs"><Link>Services\CsvImportService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Services\UndoRenameService.cs"><Link>Services\UndoRenameService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Utils\RelayCommand.cs"><Link>Utils\RelayCommand.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Utils\TextCaseConversionService.cs"><Link>Utils\TextCaseConversionService.cs</Link></Compile>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Properties\AssemblyInfo.cs"><Link>Properties\AssemblyInfo.cs</Link></Compile>
+    <Page Include="..\RevitAPI_FamilyRenamerV02.R22\MainView\MainView.xaml">
+      <Link>MainView\MainView.xaml</Link>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\MainView\MainView.xaml.cs">
+      <DependentUpon>MainView.xaml</DependentUpon>
+      <Link>MainView\MainView.xaml.cs</Link>
+    </Compile>
+    <Page Include="..\RevitAPI_FamilyRenamerV02.R22\Views\AboutWindow.xaml">
+      <Link>Views\AboutWindow.xaml</Link>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="..\RevitAPI_FamilyRenamerV02.R22\Views\AboutWindow.xaml.cs">
+      <DependentUpon>AboutWindow.xaml</DependentUpon>
+      <Link>Views\AboutWindow.xaml.cs</Link>
+    </Compile>
+    <Page Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Styles\AppTheme.xaml">
+      <Link>Resources\Styles\AppTheme.xaml</Link>
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Apply.png"><Link>Resources\Icons\Apply.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Apply_V2.png"><Link>Resources\Icons\Apply_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Apply_V2_OnPrimary.png"><Link>Resources\Icons\Apply_V2_OnPrimary.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Both.png"><Link>Resources\Icons\Both.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Category.png"><Link>Resources\Icons\Category.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Clear.png"><Link>Resources\Icons\Clear.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Clear_V2.png"><Link>Resources\Icons\Clear_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Export_CSV.png"><Link>Resources\Icons\Export_CSV.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Export_CSV_V2.png"><Link>Resources\Icons\Export_CSV_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Export_Table.png"><Link>Resources\Icons\Export_Table.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Family.png"><Link>Resources\Icons\Family.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Filter.png"><Link>Resources\Icons\Filter.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Find_Replace.png"><Link>Resources\Icons\Find_Replace.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Import_CSV.png"><Link>Resources\Icons\Import_CSV.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Import_CSV_V2.png"><Link>Resources\Icons\Import_CSV_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Invert.png"><Link>Resources\Icons\Invert.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Invert_V2.png"><Link>Resources\Icons\Invert_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Lowercase.png"><Link>Resources\Icons\Lowercase.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Lowercase_V2.png"><Link>Resources\Icons\Lowercase_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\OK.png"><Link>Resources\Icons\OK.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Prefix.png"><Link>Resources\Icons\Prefix.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Prefix_V2.png"><Link>Resources\Icons\Prefix_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Refresh_V2.png"><Link>Resources\Icons\Refresh_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Search.png"><Link>Resources\Icons\Search.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Select_All.png"><Link>Resources\Icons\Select_All.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Select_All_V2.png"><Link>Resources\Icons\Select_All_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Solo_Duck_64.png"><Link>Resources\Icons\Solo_Duck_64.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Two-tone duck Q logo icon.png"><Link>Resources\Icons\Two-tone duck Q logo icon.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Source_Schedule.png"><Link>Resources\Icons\Source_Schedule.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Suffix.png"><Link>Resources\Icons\Suffix.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Suffix_V2.png"><Link>Resources\Icons\Suffix_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Title_Case.png"><Link>Resources\Icons\Title_Case.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Title_Case_V2.png"><Link>Resources\Icons\Title_Case_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Type.png"><Link>Resources\Icons\Type.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Undo.png"><Link>Resources\Icons\Undo.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Undo_V2.png"><Link>Resources\Icons\Undo_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Uppercase.png"><Link>Resources\Icons\Uppercase.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Uppercase_V2.png"><Link>Resources\Icons\Uppercase_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Validate.png"><Link>Resources\Icons\Validate.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Validate_V2.png"><Link>Resources\Icons\Validate_V2.png</Link></Resource>
+    <Resource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Icons\Warning.png"><Link>Resources\Icons\Warning.png</Link></Resource>
+    <EmbeddedResource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Documentation\PrivacyPolicy.html">
+      <Link>Resources\Documentation\PrivacyPolicy.html</Link>
+      <LogicalName>RevitAPI_FamilyRenamerV02.R22.Resources.Documentation.PrivacyPolicy.html</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\RevitAPI_FamilyRenamerV02.R22\Resources\Documentation\Solo-Family-Renamer-User-Guide.pdf">
+      <Link>Resources\Documentation\Solo-Family-Renamer-User-Guide.pdf</Link>
+      <LogicalName>RevitAPI_FamilyRenamerV02.R22.Resources.Documentation.Solo-Family-Renamer-User-Guide.pdf</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Library\ZimovetsPluginLibrary.Parameters.Export\net8\ZimovetsPluginLibrary.Parameters.Export.net8.csproj" />
+    <ProjectReference Include="..\..\..\Library\ZimovetsPluginLibrary.Parameters.Import\net8\ZimovetsPluginLibrary.Parameters.Import.net8.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="ClosedXML">
+      <HintPath>..\..\..\Library\ZimovetsPluginLibrary.Parameters.Export\packages\ClosedXML.0.95.4\lib\netstandard2.0\ClosedXML.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="DocumentFormat.OpenXml">
+      <HintPath>..\..\..\Library\ZimovetsPluginLibrary.Parameters.Export\packages\DocumentFormat.OpenXml.2.7.2\lib\net46\DocumentFormat.OpenXml.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="ExcelNumberFormat">
+      <HintPath>..\..\..\Library\ZimovetsPluginLibrary.Parameters.Export\packages\ExcelNumberFormat.1.0.10\lib\netstandard2.0\ExcelNumberFormat.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.IO.Packaging">
+      <HintPath>..\..\..\Library\ZimovetsPluginLibrary.Parameters.Export\packages\System.IO.Packaging.4.0.0\lib\net46\System.IO.Packaging.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

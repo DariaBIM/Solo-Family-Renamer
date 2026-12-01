@@ -1,0 +1,74 @@
+﻿<Window x:Class="RevitAPI_FamilyRenamerV02.R22.Views.AboutWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="About"
+        Icon="/Solo.FamilyRenamer;component/Resources/Icons/Solo_Duck_64.png"
+        Width="380"
+        SizeToContent="Height"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner"
+        ShowInTaskbar="False">
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="/Solo.FamilyRenamer;component/Resources/Styles/AppTheme.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+    <Border Background="{StaticResource WindowBackgroundBrush}"
+            Padding="24">
+        <StackPanel>
+            <TextBlock Text="Solo · Family Renamer"
+                       FontSize="18"
+                       FontWeight="SemiBold"
+                       Foreground="{StaticResource PrimaryTextBrush}"
+                       Margin="0,0,0,16" />
+            <TextBlock Margin="0,0,0,4"
+                       Foreground="{StaticResource SecondaryTextBrush}">
+                <Run Text="Version:" FontWeight="SemiBold" />
+                <Run x:Name="VersionRun" />
+            </TextBlock>
+            <TextBlock Margin="0,0,0,4"
+                       Foreground="{StaticResource SecondaryTextBrush}">
+                <Run Text="Revit:" FontWeight="SemiBold" />
+                <Run x:Name="RevitYearRun" />
+            </TextBlock>
+            <TextBlock Margin="0,0,0,16"
+                       Foreground="{StaticResource SecondaryTextBrush}">
+                <Run Text="Author:" FontWeight="SemiBold" />
+                <Run Text="Daria Zimovets" />
+            </TextBlock>
+            <TextBlock Margin="0,0,0,12">
+                <Hyperlink Click="DocumentationLink_Click"
+                           Foreground="{StaticResource AccentBrush}"
+                           TextDecorations="Underline"
+                           Cursor="Hand">
+                    Open instructions
+                </Hyperlink>
+            </TextBlock>
+            <StackPanel Orientation="Vertical"
+                        Margin="0,0,0,20">
+                <Button Content="Privacy Policy"
+                        Style="{StaticResource NeutralButtonStyle}"
+                        Height="32"
+                        HorizontalAlignment="Stretch"
+                        Margin="0,0,0,8"
+                        Click="PrivacyPolicyButton_Click" />
+                <Button Content="User Guide (PDF)"
+                        Style="{StaticResource NeutralButtonStyle}"
+                        Height="32"
+                        HorizontalAlignment="Stretch"
+                        Click="UserGuideButton_Click" />
+            </StackPanel>
+            <Button Content="Close"
+                    Style="{StaticResource NeutralButtonStyle}"
+                    Width="90"
+                    Height="32"
+                    HorizontalAlignment="Right"
+                    IsDefault="True"
+                    IsCancel="True"
+                    Click="CloseButton_Click" />
+        </StackPanel>
+    </Border>
+</Window>
+
